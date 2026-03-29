@@ -1,0 +1,125 @@
+.filterSidebar {
+  width: 240px;
+  flex-shrink: 0;
+  border-right: 1px solid #d8d8d8;
+  padding-right: 24px;
+  transition: all 0.3s ease;
+}
+
+.filterSidebar.hidden {
+  display: none;
+}
+
+.filterSidebar.visible {
+  display: block;
+}
+
+.filterHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #d8d8d8;
+  margin-bottom: 8px;
+}
+
+.filterTitle {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #252020;
+}
+
+.filterClearBtn {
+  font-size: 12px;
+  font-weight: 500;
+  color: #888;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  font-family: 'Jost', sans-serif;
+  letter-spacing: 0.04em;
+  transition: color 0.25s ease;
+}
+
+.filterClearBtn:hover {
+  color: #000000;
+}
+
+.filterContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.filterSection {
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.filterSectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'Jost', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #252020;
+  letter-spacing: 0.04em;
+  text-align: left;
+  transition: opacity 0.25s ease;
+}
+
+.filterSectionHeader:hover {
+  opacity: 0.7;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.filterOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 14px;
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+}
+
+.filterOptionLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #555;
+  transition: color 0.2s ease;
+}
+
+.filterOptionLabel:hover {
+  color: #000;
+}
+
+.filterCheckbox {
+  width: 16px;
+  height: 16px;
+  accent-color: #000000;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .filterSidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #d8d8d8;
+    padding-right: 0;
+    padding-bottom: 24px;
+  }
+}
